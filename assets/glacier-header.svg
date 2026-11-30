@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 280" width="960" height="280" role="img" aria-labelledby="glacier-header-title glacier-header-desc">
+  <title id="glacier-header-title">Santhosh — Frontend engineer &amp; creative developer</title>
+  <desc id="glacier-header-desc">Glacier gradient editorial header featuring the s. lettermark, India / Open to work status, santhosh wordmark, and santhoshh.xyz link.</desc>
+  <defs>
+    <linearGradient id="glacier-bg" gradientUnits="userSpaceOnUse" x1="32" y1="-69" x2="928" y2="349">
+      <stop offset="0%" stop-color="#C5F3EE" />
+      <stop offset="50%" stop-color="#9FC9F4" />
+      <stop offset="100%" stop-color="#B8B4F5" />
+    </linearGradient>
+  </defs>
+
+  <!-- Glacier Surface -->
+  <rect
+    x="0.5"
+    y="0.5"
+    width="959"
+    height="279"
+    rx="18"
+    fill="url(#glacier-bg)"
+    stroke="#080808"
+    stroke-opacity="0.14"
+    stroke-width="1"
+  />
+
+  <!-- Top-left: Custom s. lettermark (exact portfolio path) -->
+  <g transform="translate(36, 26) scale(1.26)">
+    <path
+      d="M 14.2 8.2 C 13.8 6.4 11.8 5.6 9.5 5.6 C 6.8 5.6 4.9 6.9 4.9 8.8 C 4.9 10.9 6.9 11.6 9.7 12.2 C 12.6 12.8 14.5 13.6 14.5 16.0 C 14.5 18.2 12.4 19.4 9.5 19.4 C 6.8 19.4 4.9 18.3 4.5 16.5"
+      fill="none"
+      stroke="#080808"
+      stroke-width="2.8"
+      stroke-linecap="butt"
+      stroke-linejoin="round"
+    />
+    <circle cx="19.4" cy="19.1" r="1.8" fill="#0F3A57" />
+  </g>
+
+  <!-- Top-right: Location & availability -->
+  <text
+    x="920"
+    y="49"
+    text-anchor="end"
+    fill="#080808"
+    fill-opacity="0.74"
+    font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif"
+    font-size="18.5"
+    font-weight="600"
+    letter-spacing="-0.2"
+  >India / Open to work.</text>
+
+  <!-- Primary editorial wordmark -->
+  <text
+    x="36"
+    y="158"
+    fill="#080808"
+    font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif"
+    font-size="112"
+    font-weight="800"
+    letter-spacing="-5.0"
+  >santhosh</text>
+
+  <!-- Role subtitle -->
+  <text
+    x="40"
+    y="198"
+    fill="#080808"
+    fill-opacity="0.8"
+    font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif"
+    font-size="23.5"
+    font-weight="500"
+    letter-spacing="-0.35"
+  >Frontend engineer &amp; creative developer.</text>
+
+  <!-- Bottom utility hairline & metadata -->
+  <line x1="40" y1="224" x2="920" y2="224" stroke="#080808" stroke-opacity="0.16" stroke-width="1" />
+
+  <text
+    x="40"
+    y="255"
+    fill="#080808"
+    fill-opacity="0.74"
+    font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif"
+    font-size="18"
+    font-weight="500"
+    letter-spacing="-0.15"
+  >A work in progress.</text>
+
+  <text
+    x="920"
+    y="255"
+    text-anchor="end"
+    fill="#080808"
+    font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif"
+    font-size="18"
+    font-weight="600"
+    letter-spacing="-0.15"
+  >santhoshh.xyz</text>
+</svg>
